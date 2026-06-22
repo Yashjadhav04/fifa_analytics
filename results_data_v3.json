@@ -1,0 +1,489 @@
+{
+  "events_shape": [
+    1313783,
+    53
+  ],
+  "matches_shape": [
+    380,
+    29
+  ],
+  "n_unique_players": 549,
+  "n_entries": 66880,
+  "n_foul_won": 8417,
+  "foul_rate": 0.12585227272727273,
+  "avg_chain_length": 19.466746411483253,
+  "features_clean": [
+    "x",
+    "y",
+    "dist_to_goal",
+    "dist_to_touchline",
+    "in_final_third",
+    "in_penalty_area",
+    "central_corridor",
+    "wide_channel",
+    "under_pressure_flag",
+    "is_ball_recovery",
+    "counterpress_flag",
+    "pressure_x_final_third",
+    "is_home",
+    "pp_regular_play",
+    "pp_from_throw_in",
+    "pp_from_free_kick",
+    "pp_from_goal_kick",
+    "pp_from_corner",
+    "pp_from_counter",
+    "minute",
+    "minute_sq",
+    "second_half",
+    "late_game",
+    "pos_FWD",
+    "pos_GK",
+    "pos_MID",
+    "player_foul_rate_clean",
+    "team_foul_draw_rate",
+    "opp_foul_rate",
+    "ref_avg_fouls",
+    "team_score_diff",
+    "log_chain_length",
+    "n_passes",
+    "n_carries",
+    "n_dribbles",
+    "log_carry_dist"
+  ],
+  "features_no_chain": [
+    "x",
+    "y",
+    "dist_to_goal",
+    "dist_to_touchline",
+    "in_final_third",
+    "in_penalty_area",
+    "central_corridor",
+    "wide_channel",
+    "under_pressure_flag",
+    "is_ball_recovery",
+    "counterpress_flag",
+    "pressure_x_final_third",
+    "is_home",
+    "pp_regular_play",
+    "pp_from_throw_in",
+    "pp_from_free_kick",
+    "pp_from_goal_kick",
+    "pp_from_corner",
+    "pp_from_counter",
+    "minute",
+    "minute_sq",
+    "second_half",
+    "late_game",
+    "pos_FWD",
+    "pos_GK",
+    "pos_MID",
+    "player_foul_rate_clean",
+    "team_foul_draw_rate",
+    "opp_foul_rate",
+    "ref_avg_fouls",
+    "team_score_diff"
+  ],
+  "n_features": 36,
+  "model_dataset_shape": [
+    66880,
+    36
+  ],
+  "positive_rate": 0.12585227272727273,
+  "cv_results": {
+    "Logistic Regression": {
+      "auc_mean": 0.7029,
+      "auc_std": 0.0099,
+      "ap_mean": 0.2478,
+      "ap_std": 0.0123
+    },
+    "Random Forest": {
+      "auc_mean": 0.742,
+      "auc_std": 0.0069,
+      "ap_mean": 0.3686,
+      "ap_std": 0.0046
+    },
+    "Gradient Boosting": {
+      "auc_mean": 0.8172,
+      "auc_std": 0.0042,
+      "ap_mean": 0.4292,
+      "ap_std": 0.0048
+    },
+    "LightGBM": {
+      "auc_mean": 0.8201,
+      "auc_std": 0.0045,
+      "ap_mean": 0.4344,
+      "ap_std": 0.0044
+    }
+  },
+  "holdout_results": {
+    "Logistic Regression": {
+      "auc": 0.7018240238021234,
+      "ap": 0.2403805363834227,
+      "brier": 0.22379210764582388,
+      "logloss": 0.6384661726303293
+    },
+    "Random Forest": {
+      "auc": 0.7278161912295974,
+      "ap": 0.3573101138121369,
+      "brier": 0.195267738141431,
+      "logloss": 0.5704338698211233
+    },
+    "Gradient Boosting": {
+      "auc": 0.8219733735691321,
+      "ap": 0.43020937740018933,
+      "brier": 0.08806285540135123,
+      "logloss": 0.2942696916100017
+    },
+    "LightGBM": {
+      "auc": 0.8217505790835354,
+      "ap": 0.4353651408603923,
+      "brier": 0.16618097484259,
+      "logloss": 0.4885359825705897
+    }
+  },
+  "temporal_split": {
+    "train": 52694,
+    "test": 14186
+  },
+  "ablation": {
+    "leaky_auc": 0.8284,
+    "clean_auc": 0.821,
+    "no_chain_auc": 0.6061,
+    "clean_ap": 0.4328,
+    "no_chain_ap": 0.1827
+  },
+  "calibration": {
+    "brier_uncal": 0.16618097484259,
+    "brier_cal": 0.0872900838319522,
+    "logloss_uncal": 0.4885359825705897,
+    "logloss_cal": 0.2891611197261065,
+    "auc_cal": 0.8221270058592829
+  },
+  "top_players": [
+    {
+      "player.name": "Dwight Gayle",
+      "actual": 26,
+      "xFoul": 16.002836538677407,
+      "skill": 9.997163461322593,
+      "n": 96
+    },
+    {
+      "player.name": "Jack Colback",
+      "actual": 32,
+      "xFoul": 22.176028681050305,
+      "skill": 9.823971318949695,
+      "n": 166
+    },
+    {
+      "player.name": "Bojan Krk\u00edc P\u00e9rez",
+      "actual": 34,
+      "xFoul": 25.266954580216627,
+      "skill": 8.733045419783373,
+      "n": 190
+    },
+    {
+      "player.name": "Dan Gosling",
+      "actual": 46,
+      "xFoul": 37.40423657148368,
+      "skill": 8.595763428516321,
+      "n": 252
+    },
+    {
+      "player.name": "Jeremain Lens",
+      "actual": 31,
+      "xFoul": 22.66729178812162,
+      "skill": 8.33270821187838,
+      "n": 152
+    },
+    {
+      "player.name": "Ignacio Monreal Eraso",
+      "actual": 29,
+      "xFoul": 20.69327150906971,
+      "skill": 8.30672849093029,
+      "n": 144
+    },
+    {
+      "player.name": "Shinji Okazaki",
+      "actual": 43,
+      "xFoul": 35.24295815614624,
+      "skill": 7.757041843853763,
+      "n": 301
+    },
+    {
+      "player.name": "Eden Hazard",
+      "actual": 52,
+      "xFoul": 44.32645998906899,
+      "skill": 7.6735400109310135,
+      "n": 295
+    },
+    {
+      "player.name": "James McCarthy",
+      "actual": 32,
+      "xFoul": 24.487745449814785,
+      "skill": 7.512254550185215,
+      "n": 179
+    },
+    {
+      "player.name": "Sadio Man\u00e9",
+      "actual": 57,
+      "xFoul": 49.51149635128604,
+      "skill": 7.488503648713959,
+      "n": 363
+    },
+    {
+      "player.name": "Carlos Alberto S\u00e1nchez Moreno",
+      "actual": 22,
+      "xFoul": 14.602906716553768,
+      "skill": 7.397093283446232,
+      "n": 134
+    },
+    {
+      "player.name": "Philipp Wollscheid",
+      "actual": 30,
+      "xFoul": 22.935894613652394,
+      "skill": 7.064105386347606,
+      "n": 210
+    },
+    {
+      "player.name": "Bastian Schweinsteiger",
+      "actual": 27,
+      "xFoul": 19.94968868086907,
+      "skill": 7.05031131913093,
+      "n": 148
+    },
+    {
+      "player.name": "Sergio Leonel Ag\u00fcero del Castillo",
+      "actual": 49,
+      "xFoul": 42.125012739216736,
+      "skill": 6.874987260783264,
+      "n": 301
+    },
+    {
+      "player.name": "Cameron Jerome",
+      "actual": 31,
+      "xFoul": 24.2537110166949,
+      "skill": 6.746288983305099,
+      "n": 283
+    }
+  ],
+  "bottom_players": [
+    {
+      "player.name": "Dimitri Payet",
+      "actual": 31,
+      "xFoul": 38.98728541007581,
+      "skill": -7.987285410075813,
+      "n": 281
+    },
+    {
+      "player.name": "Anthony Martial",
+      "actual": 32,
+      "xFoul": 40.04270958172267,
+      "skill": -8.042709581722669,
+      "n": 271
+    },
+    {
+      "player.name": "Moussa Sissoko",
+      "actual": 38,
+      "xFoul": 46.32800790193468,
+      "skill": -8.328007901934683,
+      "n": 425
+    },
+    {
+      "player.name": "Fernando Luiz Rosa",
+      "actual": 31,
+      "xFoul": 39.87276043152079,
+      "skill": -8.872760431520788,
+      "n": 263
+    },
+    {
+      "player.name": "Jordan Ayew",
+      "actual": 38,
+      "xFoul": 47.11423821154402,
+      "skill": -9.11423821154402,
+      "n": 373
+    },
+    {
+      "player.name": "Philippe Coutinho Correia",
+      "actual": 17,
+      "xFoul": 26.13320322418438,
+      "skill": -9.133203224184381,
+      "n": 213
+    },
+    {
+      "player.name": "Steve Cook",
+      "actual": 26,
+      "xFoul": 35.14293107957929,
+      "skill": -9.142931079579292,
+      "n": 300
+    },
+    {
+      "player.name": "Andr\u00e9 Ayew Pel\u00e9",
+      "actual": 34,
+      "xFoul": 44.11581497127946,
+      "skill": -10.115814971279462,
+      "n": 302
+    },
+    {
+      "player.name": "Eric Dier",
+      "actual": 21,
+      "xFoul": 31.27398108625039,
+      "skill": -10.27398108625039,
+      "n": 294
+    },
+    {
+      "player.name": "Ross Barkley",
+      "actual": 52,
+      "xFoul": 64.14766839167534,
+      "skill": -12.147668391675339,
+      "n": 421
+    }
+  ],
+  "team_xfoul": [
+    {
+      "team.name": "Manchester City",
+      "actual": 447,
+      "expected": 473.4125119484489,
+      "skill": -26.412511948448923
+    },
+    {
+      "team.name": "West Ham United",
+      "actual": 458,
+      "expected": 477.0131494753197,
+      "skill": -19.01314947531972
+    },
+    {
+      "team.name": "Tottenham Hotspur",
+      "actual": 418,
+      "expected": 433.5385374953427,
+      "skill": -15.538537495342723
+    },
+    {
+      "team.name": "Manchester United",
+      "actual": 422,
+      "expected": 437.4296189459943,
+      "skill": -15.42961894599432
+    },
+    {
+      "team.name": "West Bromwich Albion",
+      "actual": 367,
+      "expected": 380.6625959543835,
+      "skill": -13.662595954383505
+    },
+    {
+      "team.name": "Newcastle United",
+      "actual": 362,
+      "expected": 374.67467605194,
+      "skill": -12.674676051940025
+    },
+    {
+      "team.name": "Arsenal",
+      "actual": 487,
+      "expected": 497.26303786804334,
+      "skill": -10.263037868043341
+    },
+    {
+      "team.name": "Sunderland",
+      "actual": 393,
+      "expected": 402.25930309361365,
+      "skill": -9.259303093613653
+    },
+    {
+      "team.name": "Watford",
+      "actual": 369,
+      "expected": 376.89288531692495,
+      "skill": -7.892885316924946
+    },
+    {
+      "team.name": "AFC Bournemouth",
+      "actual": 440,
+      "expected": 447.3858111641018,
+      "skill": -7.385811164101824
+    },
+    {
+      "team.name": "Swansea City",
+      "actual": 463,
+      "expected": 469.19576752628296,
+      "skill": -6.195767526282964
+    },
+    {
+      "team.name": "Aston Villa",
+      "actual": 403,
+      "expected": 409.1569612648449,
+      "skill": -6.156961264844881
+    },
+    {
+      "team.name": "Southampton",
+      "actual": 404,
+      "expected": 408.0386331916291,
+      "skill": -4.038633191629117
+    },
+    {
+      "team.name": "Everton",
+      "actual": 431,
+      "expected": 432.7573486972415,
+      "skill": -1.7573486972415253
+    },
+    {
+      "team.name": "Leicester City",
+      "actual": 369,
+      "expected": 370.3241468177057,
+      "skill": -1.3241468177056959
+    },
+    {
+      "team.name": "Stoke City",
+      "actual": 405,
+      "expected": 405.49325360246513,
+      "skill": -0.4932536024651313
+    },
+    {
+      "team.name": "Liverpool",
+      "actual": 428,
+      "expected": 426.92721977442704,
+      "skill": 1.0727802255729557
+    },
+    {
+      "team.name": "Crystal Palace",
+      "actual": 475,
+      "expected": 467.3894099056794,
+      "skill": 7.610590094320628
+    },
+    {
+      "team.name": "Norwich City",
+      "actual": 358,
+      "expected": 348.30445684049124,
+      "skill": 9.695543159508759
+    },
+    {
+      "team.name": "Chelsea",
+      "actual": 518,
+      "expected": 492.32250871470774,
+      "skill": 25.677491285292263
+    }
+  ],
+  "cluster_labels": {
+    "3": "Low-Risk Receivers",
+    "1": "Mid-Pitch Workers",
+    "0": "Contested Ball-Winners",
+    "2": "Foul Magnets"
+  },
+  "cluster_sizes": {
+    "Contested Ball-Winners": 111,
+    "Mid-Pitch Workers": 88,
+    "Foul Magnets": 85,
+    "Low-Risk Receivers": 20
+  },
+  "fws_split_half_r": 0.6613942738114356,
+  "fws_split_half_p": 7.664677113299702e-36,
+  "preceding_events": {
+    "Foul Committed": 9102,
+    "Ball Receipt*": 5,
+    "Pressure": 2,
+    "Clearance": 1,
+    "Pass": 1,
+    "Interception": 1
+  },
+  "pressure_rates": {
+    "no_pressure": 11.892463019488144,
+    "under_pressure": 18.27956989247312
+  }
+}
